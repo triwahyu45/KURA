@@ -1,6 +1,6 @@
 {
   "vault_name": "KURA",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "assets": [
     {
       "id": "studio_workbench",
@@ -179,7 +179,14 @@
     }
   ],
   "external_sources": {
-    "polyhaven": "CC0 models & HDRIs via api.polyhaven.com",
-    "toxsam": "CC0 GLB models via ToxSam/open-source-3D-assets"
+    "registry": "registry/sources.json",
+    "polyhaven": "CC0 models, HDRIs & PBR textures via api.polyhaven.com",
+    "ambientcg": "CC0 PBR materials, HDRIs & 3D scans via ambientcg.com/api/v2",
+    "icosa": "CC-BY / CC0 GLTF2 & GLB archive (140k+ models) via api.icosa.gallery",
+    "quaternius": "CC0 / MIT stylized low-poly GLBs via trebeljahr/quaternius-showcase",
+    "toxsam": "CC0 GLB models via ToxSam/open-source-3D-assets",
+    "nasa": "Public Domain spacecraft & planetary GLBs via nasa/NASA-3D-Resources",
+    "khronos": "Open-sample PBR GLBs via KhronosGroup/glTF-Sample-Assets",
+    "kenney": "CC0 / MIT modular GLBs via KenneyNL Starter Kits"
   }
 }

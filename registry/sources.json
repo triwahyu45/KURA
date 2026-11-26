@@ -1,0 +1,89 @@
+{
+  "version": "2.0.0",
+  "description": "Zero-bloat registry of verified free & open-license 3D asset repositories and live APIs accessed on demand by KURA MCP.",
+  "sources": {
+    "polyhaven": {
+      "name": "Poly Haven",
+      "url": "https://api.polyhaven.com",
+      "license": "CC0",
+      "approx_count": 2393,
+      "types": ["model", "hdri", "texture"],
+      "mode": "cached-index",
+      "best_for": "Photorealistic PBR props, studio/outdoor HDRIs, and seamless PBR textures"
+    },
+    "ambientcg": {
+      "name": "ambientCG",
+      "url": "https://ambientcg.com/api/v2/full_json",
+      "license": "CC0",
+      "approx_count": 2487,
+      "types": ["material", "hdri", "model"],
+      "mode": "live-api",
+      "best_for": "CC0 PBR materials (wood, metal, concrete, PCB/plastic), HDRIs, and 3D scans"
+    },
+    "icosa": {
+      "name": "Icosa Gallery (Google Poly Archive)",
+      "url": "https://api.icosa.gallery/v1/assets",
+      "license": "CC-BY",
+      "approx_count": 140756,
+      "types": ["model"],
+      "mode": "live-api",
+      "attribution_required": true,
+      "best_for": "Massive library of low-poly/stylized GLTF2 & GLB models (robots, vehicles, props, characters)"
+    },
+    "quaternius": {
+      "name": "Quaternius Showcase",
+      "url": "https://github.com/trebeljahr/quaternius-showcase",
+      "license": "CC0 / MIT",
+      "approx_count": 1545,
+      "types": ["model"],
+      "mode": "github-tree",
+      "branch": "main",
+      "path_prefix": "public/glb/",
+      "best_for": "Stylized low-poly characters, modular environments, RPG items, vehicles, and nature packs"
+    },
+    "toxsam": {
+      "name": "ToxSam Open-Source 3D Assets",
+      "url": "https://github.com/ToxSam/open-source-3D-assets",
+      "license": "CC0",
+      "approx_count": 991,
+      "types": ["model"],
+      "mode": "github-tree",
+      "branch": "main",
+      "best_for": "Curated CC0 GLB props, furniture, electronics, and scene-ready meshes"
+    },
+    "nasa": {
+      "name": "NASA 3D Resources",
+      "url": "https://github.com/nasa/NASA-3D-Resources",
+      "license": "Public Domain",
+      "approx_count": 257,
+      "types": ["model"],
+      "mode": "github-tree",
+      "branch": "master",
+      "best_for": "Spacecraft, rovers, satellites, rockets, and planetary terrain models"
+    },
+    "khronos": {
+      "name": "Khronos glTF Sample Assets",
+      "url": "https://github.com/KhronosGroup/glTF-Sample-Assets",
+      "license": "CC0 / Open Sample",
+      "approx_count": 123,
+      "types": ["model"],
+      "mode": "cached-index",
+      "index_url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/model-index.json",
+      "best_for": "Reference PBR GLB models for Three.js/WebGPU material, lighting, and shader QA"
+    },
+    "kenney": {
+      "name": "Kenney 3D Starter Kits",
+      "url": "https://github.com/KenneyNL/Starter-Kit-3D-Platformer",
+      "repos": [
+        "KenneyNL/Starter-Kit-3D-Platformer",
+        "KenneyNL/Starter-Kit-City-Builder"
+      ],
+      "license": "CC0 / MIT",
+      "approx_count": 30,
+      "types": ["model"],
+      "mode": "github-tree",
+      "branch": "main",
+      "best_for": "Clean modular low-poly city & platformer GLB props"
+    }
+  }
+}

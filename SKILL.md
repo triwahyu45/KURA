@@ -1,29 +1,43 @@
 ---
 name: KURA
-description: 3D Asset Vault & MCP server combining reusable Three.js ESM procedural builders, a searchable 2,500+ CC0 3D model/HDRI index (Poly Haven + ToxSam), and a Pick -> Build-if-Missing -> Revise-and-Persist workflow for rapid Zack D / 8-bit / engineering 3D videos.
+description: Zero-bloat 3D Asset Vault & MCP server combining pure-text Three.js ESM procedural builders (~1-3 KB each) with on-demand connectors to 8 free/open-license external 3D repositories (~148,500+ models, HDRIs, and PBR materials) via Pick -> Build-if-Missing -> Revise-and-Persist.
 ---
 
-# Kura — 3D Asset Vault & MCP Server
+# Kura — Zero-Bloat 3D Asset Vault & MCP Server
 
-Your central 3D asset library and versioned MCP server (`kura`). Eliminates rebuilding common 3D props from scratch by enforcing a **Pick → Build if Missing → Revise & Persist** loop.
+Your central 3D asset library and versioned MCP server (`kura`). Keeps the repository ultra-light (~50 KB) by storing **pure-text Three.js ESM procedural builders** locally and querying **8 free/open-license external 3D repositories** on demand into gitignored `assets/cc0_cache/`.
 
 ---
 
 ## Core Workflow (`kura` MCP Tools)
 
-1. **Pick First (`search_assets` / `list_assets` / `get_asset`)**:
-   - Before writing any 3D mesh code, query `kura` (`search_assets(query)`).
-   - If a local procedural `.js` or cached `.glb` asset exists in `registry/catalog.json`, call `get_asset(asset_id)` and drop it straight into your Three.js / Remotion / Blender scene.
-   - If a match exists in the **2,500+ CC0 index** (`registry/cc0_index.json` from Poly Haven & ToxSam), call `fetch_cc0_asset(source, remote_id)` to cache it locally in `assets/cc0_cache/`.
+1. **Pick First (`search_assets` / `search_online_assets` / `list_sources` / `get_asset`)**:
+   - Query local procedural `.js` builders first via `search_assets(query)`.
+   - To search across all **8 external repos (~148,500+ assets)**, call `search_online_assets(query, source="all")`.
+   - Call `fetch_cc0_asset(source, remote_id)` to download and register an external asset locally inside gitignored `assets/cc0_cache/`. For `CC-BY` assets (e.g., `icosa`), preserve the returned `attribution` field.
 2. **Build If Missing (`save_asset`)**:
-   - If no suitable asset exists, build a clean, parameterized Three.js ESM builder (`export function buildAsset(THREE, options = {})`) or export a `.glb` from `FORGE` / `ATELIER`, then call `save_asset(...)` so it becomes permanently reusable.
+   - Build a clean, parameterized Three.js ESM builder (`export function buildAsset(THREE, options = {})`) — pure text, ~1–3 KB — and call `save_asset(...)` so it becomes permanently reusable.
 3. **Revise & Persist (`revise_asset`)**:
-   - Whenever the user asks to fix proportions, colors, joints, or materials on an asset, call `revise_asset(asset_id, change_summary, code=...)` to bump its semver (`1.0.0 → 1.1.0`) and save the improved version for all future projects.
+   - Whenever proportions, colors, joints, or materials need fixes, call `revise_asset(asset_id, change_summary, code=...)` to bump semver (`1.0.0 → 1.1.0`) and keep revision history.
 
 ---
 
-## Mandatory Self-Audit & Revise-Before-Delivery Gate
+## Registered External 3D Repositories (`registry/sources.json`)
 
-Before finishing any 3D asset build or revision:
-1. Run `vault_stats()` (or `tests/test_kura_mcp.py`) to confirm every registered catalog path exists and JSON metadata is valid.
+| Source ID | Repository / API | License | Approx. Assets | Best For |
+| :--- | :--- | :--- | :--- | :--- |
+| `polyhaven` | Poly Haven API | `CC0` | ~2,393 | Photorealistic models, HDRIs, PBR textures |
+| `ambientcg` | ambientCG API v2 | `CC0` | ~2,487 | PBR materials, HDRIs, 3D scans |
+| `icosa` | Icosa Gallery (Google Poly) | `CC-BY` / `CC0` | ~140,756 | Low-poly/stylized GLTF2 & GLB models |
+| `quaternius` | `trebeljahr/quaternius-showcase` | `CC0 / MIT` | ~1,545 | Stylized characters, RPG, vehicles, nature GLBs |
+| `toxsam` | `ToxSam/open-source-3D-assets` | `CC0` | ~991 | Curated GLB props & electronics |
+| `nasa` | `nasa/NASA-3D-Resources` | `Public Domain` | ~257 | Spacecraft, rovers, planetary GLBs |
+| `khronos` | `KhronosGroup/glTF-Sample-Assets` | `CC0 / Sample` | ~123 | Reference PBR GLBs for Three.js/WebGPU QA |
+| `kenney` | `KenneyNL/Starter-Kit-*` | `CC0 / MIT` | 30 | Modular platformer & city GLBs |
+
+---
+
+## Mandatory Self-Audit Gate
+
+1. Run `vault_stats()` (or `python -B tests/test_kura_mcp.py`) to confirm every registered path exists and `healthy == True`.
 2. Visually inspect a rendered frame of any newly created or revised 3D asset via `STUDIO` or `ATELIER` before marking it ready.
