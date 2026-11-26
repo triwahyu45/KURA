@@ -1,0 +1,185 @@
+{
+  "vault_name": "KURA",
+  "version": "1.0.0",
+  "assets": [
+    {
+      "id": "studio_workbench",
+      "name": "Persistent Studio Workbench",
+      "category": "environment",
+      "format": "threejs-esm",
+      "path": "assets/procedural/studio_workbench.js",
+      "version": "1.0.0",
+      "license": "MIT",
+      "tags": [
+        "studio",
+        "workbench",
+        "desk",
+        "lamp",
+        "monitor",
+        "sekilokarbon",
+        "alloyrobotics"
+      ],
+      "description": "Moody dark concrete/walnut studio workbench with desk lamp and wall monitor.",
+      "params": [
+        "deskColor",
+        "floorColor"
+      ],
+      "revisions": []
+    },
+    {
+      "id": "stylized_human_rig",
+      "name": "Stylized Matte-Clay Human Rig",
+      "category": "character",
+      "format": "threejs-esm",
+      "path": "assets/procedural/stylized_human_rig.js",
+      "version": "1.0.0",
+      "license": "MIT",
+      "tags": [
+        "human",
+        "character",
+        "rig",
+        "zackd",
+        "explainer",
+        "clay"
+      ],
+      "description": "Zack D-style matte-clay articulated 3D human with torso, head, arm, and leg pivots.",
+      "params": [
+        "skinColor",
+        "shirtColor",
+        "pantsColor"
+      ],
+      "revisions": []
+    },
+    {
+      "id": "line_follower_bot",
+      "name": "High-Speed Line Follower Robot",
+      "category": "robotics",
+      "format": "threejs-esm",
+      "path": "assets/procedural/line_follower_bot.js",
+      "version": "1.0.0",
+      "license": "MIT",
+      "tags": [
+        "robot",
+        "line-follower",
+        "chios",
+        "ichibot",
+        "sensor-boom",
+        "differential"
+      ],
+      "description": "Differential-drive line follower with configurable front sensor boom and 14-sensor LED bar.",
+      "params": [
+        "boomLength",
+        "trackWidth"
+      ],
+      "revisions": []
+    },
+    {
+      "id": "omni_robot_chassis",
+      "name": "4-Wheel 45-Deg Omni Robot Chassis",
+      "category": "robotics",
+      "format": "threejs-esm",
+      "path": "assets/procedural/omni_robot_chassis.js",
+      "version": "1.0.0",
+      "license": "MIT",
+      "tags": [
+        "robot",
+        "omni",
+        "holonomic",
+        "abhinaya",
+        "chassis",
+        "wheels"
+      ],
+      "description": "Dual-deck 4-wheel 45-degree omnidirectional robot chassis with perimeter bumper.",
+      "params": [
+        "radius"
+      ],
+      "revisions": []
+    },
+    {
+      "id": "imu_pcb_module",
+      "name": "IMU Breakout PCB Module",
+      "category": "electronics",
+      "format": "threejs-esm",
+      "path": "assets/procedural/imu_pcb_module.js",
+      "version": "1.0.0",
+      "license": "MIT",
+      "tags": [
+        "imu",
+        "mpu6050",
+        "pcb",
+        "sensor",
+        "electronics",
+        "axes"
+      ],
+      "description": "Blue IMU PCB breakout with gold header pins, MEMS IC, and RGB XYZ axis gizmo.",
+      "params": [],
+      "revisions": []
+    },
+    {
+      "id": "piston_engine_cutaway",
+      "name": "Single-Cylinder Engine Cutaway",
+      "category": "mechanics",
+      "format": "threejs-esm",
+      "path": "assets/procedural/piston_engine_cutaway.js",
+      "version": "1.0.0",
+      "license": "MIT",
+      "tags": [
+        "engine",
+        "piston",
+        "crank",
+        "cutaway",
+        "mechanics",
+        "sekilokarbon"
+      ],
+      "description": "Cutaway single-cylinder engine with cooling fins, glass sleeve, piston, and crank pivots.",
+      "params": [],
+      "revisions": []
+    },
+    {
+      "id": "cooling_tower_cutaway",
+      "name": "Data Center Cooling Tower Cutaway",
+      "category": "industrial",
+      "format": "threejs-esm",
+      "path": "assets/procedural/cooling_tower_cutaway.js",
+      "version": "1.0.0",
+      "license": "MIT",
+      "tags": [
+        "cooling-tower",
+        "datacenter",
+        "cutaway",
+        "industrial",
+        "hvac"
+      ],
+      "description": "Open-front cutaway industrial cooling tower with fin pack, water basin, pipes, and fan.",
+      "params": [],
+      "revisions": []
+    },
+    {
+      "id": "pixel_8bit_voxel_prop",
+      "name": "8-Bit Retro Voxel Prop Extruder",
+      "category": "pixel8bit",
+      "format": "threejs-esm",
+      "path": "assets/procedural/pixel_8bit_voxel_prop.js",
+      "version": "1.0.0",
+      "license": "MIT",
+      "tags": [
+        "8bit",
+        "pixel",
+        "voxel",
+        "retro",
+        "sprite"
+      ],
+      "description": "Extrudes any ASCII sprite pattern into a crisp 3D voxel mesh group.",
+      "params": [
+        "pattern",
+        "voxelSize",
+        "color"
+      ],
+      "revisions": []
+    }
+  ],
+  "external_sources": {
+    "polyhaven": "CC0 models & HDRIs via api.polyhaven.com",
+    "toxsam": "CC0 GLB models via ToxSam/open-source-3D-assets"
+  }
+}
