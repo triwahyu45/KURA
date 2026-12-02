@@ -34,6 +34,7 @@ Your central 3D asset library and versioned MCP server (`kura`). Keeps the repos
 | `nasa` | `nasa/NASA-3D-Resources` | `Public Domain` | ~257 | Spacecraft, rovers, planetary GLBs |
 | `khronos` | `KhronosGroup/glTF-Sample-Assets` | `CC0 / Sample` | ~123 | Reference PBR GLBs for Three.js/WebGPU QA |
 | `kenney` | `KenneyNL/Starter-Kit-*` | `CC0 / MIT` | 30 | Modular platformer & city GLBs |
+| `sand3d` *(HF / Python)* | `Sandflow-ai/sand3d` (`Sandflow/sand3d-*`) | Open | ~106,000+ | Compact declarative Python 3D programs (`bpy` -> `GLB`/`URDF`/`USDA`/`STL`, 2–6× fewer tokens; see [`references/sand3d-code-as-3d.md`](references/sand3d-code-as-3d.md)) |
 
 ---
 
