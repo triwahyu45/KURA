@@ -1,6 +1,8 @@
 ---
-name: KURA
-description: Zero-bloat 3D Asset Vault & MCP server combining pure-text Three.js ESM procedural builders (~1-3 KB each) with on-demand connectors to 8 free/open-license external 3D repositories (~148,500+ models, HDRIs, and PBR materials) via Pick -> Build-if-Missing -> Revise-and-Persist.
+name: kura
+description: Zero-bloat 3D Asset Vault & MCP server combining pure-text Three.js ESM procedural builders (~1-3 KB), 8 external 3D repositories with license provenance tracking, Sand3D declarative Python 3D, and GLB optimization. Use when searching, fetching, optimizing, or saving reusable 3D assets. Do NOT use for CAD STEP modeling (use forge) or Blender lighting/render (use atelier).
+license: MIT
+compatibility: Python 3.10+, Node.js (optional gltf-transform), MCP server
 ---
 
 # Kura — Zero-Bloat 3D Asset Vault & MCP Server
@@ -13,8 +15,10 @@ Your central 3D asset library and versioned MCP server (`kura`). Keeps the repos
 
 1. **Pick First (`search_assets` / `search_online_assets` / `list_sources` / `get_asset`)**:
    - Query local procedural `.js` builders first via `search_assets(query)`.
-   - To search across all **8 external repos (~148,500+ assets)**, call `search_online_assets(query, source="all")`.
-   - Call `fetch_cc0_asset(source, remote_id)` to download and register an external asset locally inside gitignored `assets/cc0_cache/`. For `CC-BY` assets (e.g., `icosa`), preserve the returned `attribution` field.
+   - To search across all **8 external repos** (`~7,826` pure **CC0/Public Domain** + `~140,756` **Icosa CC-BY**), call `search_online_assets(query, source="all")`.
+   - Call `fetch_cc0_asset(source, remote_id)` to download into gitignored `assets/cc0_cache/`. **Provenance Gate**: Record `provenance.json` (`source`, `license`, `attribution`, `url`) for every fetched asset and **block `CC-BY` assets** unless `attribution_ok=true` is explicitly set.
+   - **GLB Optimization Gate**: Run `npx @gltf-transform/cli optimize in.glb out.glb --compress meshopt --texture-compress webp` on fetched/exported GLBs before embedding in web showrooms.
+   - *(Optional Local Image-to-3D)*: Prefer **TRELLIS.2** (MIT, requires NVIDIA >=24 GB VRAM); note **Hunyuan3D** community license excludes EU/UK/South Korea.
 2. **Build If Missing (`save_asset`)**:
    - Build a clean, parameterized Three.js ESM builder (`export function buildAsset(THREE, options = {})`) — pure text, ~1–3 KB — and call `save_asset(...)` so it becomes permanently reusable.
 3. **Revise & Persist (`revise_asset`)**:
