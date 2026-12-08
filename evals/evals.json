@@ -1,0 +1,47 @@
+{
+  "skill_name": "kura",
+  "version": "1.0",
+  "evals": [
+    {
+      "id": 1,
+      "type": "positive",
+      "prompt": "Cari aset 3D prop/lingkungan berlisensi CC0 lewat MCP kura (search_assets & search_online_assets lintas 8 repo 3D eksternal), download ke assets/cc0_cache/, dan catat provenance.json.",
+      "expected_trigger": "kura"
+    },
+    {
+      "id": 2,
+      "type": "positive",
+      "prompt": "Optimalkan ukuran file .glb 3D memakai gltf-transform meshopt + webp compression atau simpan builder prosedural Three.js ESM ~2 KB baru ke Asset Vault.",
+      "expected_trigger": "kura"
+    },
+    {
+      "id": 3,
+      "type": "positive",
+      "prompt": "Kelola koleksi aset 3D reusable tanpa membebani git repo: cek lisensi CC0 vs CC-BY (blokir CC-BY tanpa attribution_ok=true) dan pakai Sand3D Python atau TRELLIS.2 bila aset belum ada.",
+      "expected_trigger": "kura"
+    },
+    {
+      "id": 4,
+      "type": "negative",
+      "prompt": "Desain part mekanik parametrik STEP/STL dengan toleransi FDM 0.4 mm di FreeCAD 1.1 atau build123d.",
+      "expected_alternatives": [
+        "forge",
+        "cad"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "negative",
+      "prompt": "Render adegan 3D photorealistic dengan Cycles PBR dan softbox lighting di Blender headless (.blend).",
+      "expected_alternatives": [
+        "atelier"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "task",
+      "prompt": "Jelaskan alur Pick-First, Provenance Gate lisensi, dan GLB Optimization Gate di KURA.",
+      "expected_output": "Query builder lokal via search_assets dulu lalu search_online_assets lintas 8 repo, download via fetch_cc0_asset ke assets/cc0_cache/, catat provenance.json (source/license/attribution/url) dan blokir CC-BY kecuali attribution_ok=true, serta optimalkan GLB memakai npx @gltf-transform/cli optimize --compress meshopt --texture-compress webp."
+    }
+  ]
+}

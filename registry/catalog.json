@@ -176,6 +176,81 @@
         "color"
       ],
       "revisions": []
+    },
+    {
+      "id": "quat_modular_women_casual",
+      "name": "quat_modular_women_casual",
+      "category": "external-glb",
+      "format": "glb",
+      "path": "assets/cc0_cache/quat_modular_women_casual/quat_modular_women_casual.glb",
+      "version": "1.0.0",
+      "license": "CC0 / MIT",
+      "tags": [
+        "quaternius",
+        "glb"
+      ],
+      "description": "CC0 / MIT GLB from quaternius (public/glb/modular_women/Casual.glb)",
+      "revisions": []
+    },
+    {
+      "id": "quat_modular_men_casual",
+      "name": "quat_modular_men_casual",
+      "category": "external-glb",
+      "format": "glb",
+      "path": "assets/cc0_cache/quat_modular_men_casual/quat_modular_men_casual.glb",
+      "version": "1.0.0",
+      "license": "CC0 / MIT",
+      "tags": [
+        "quaternius",
+        "glb"
+      ],
+      "description": "CC0 / MIT GLB from quaternius (public/glb/modular_men/Casual.glb)",
+      "revisions": []
+    },
+    {
+      "id": "quat_cyberpunk_pack_light_street_1",
+      "name": "quat_cyberpunk_pack_light_street_1",
+      "category": "external-glb",
+      "format": "glb",
+      "path": "assets/cc0_cache/quat_cyberpunk_pack_light_street_1/quat_cyberpunk_pack_light_street_1.glb",
+      "version": "1.0.0",
+      "license": "CC0 / MIT",
+      "tags": [
+        "quaternius",
+        "glb"
+      ],
+      "description": "CC0 / MIT GLB from quaternius (public/glb/cyberpunk_pack/Light_Street_1.glb)",
+      "revisions": []
+    },
+    {
+      "id": "quat_medieval_village_pack_bench_1",
+      "name": "quat_medieval_village_pack_bench_1",
+      "category": "external-glb",
+      "format": "glb",
+      "path": "assets/cc0_cache/quat_medieval_village_pack_bench_1/quat_medieval_village_pack_bench_1.glb",
+      "version": "1.0.0",
+      "license": "CC0 / MIT",
+      "tags": [
+        "quaternius",
+        "glb"
+      ],
+      "description": "CC0 / MIT GLB from quaternius (public/glb/medieval_village_pack/Bench_1.glb)",
+      "revisions": []
+    },
+    {
+      "id": "quat_house_interior_pack_table_roundsmall",
+      "name": "quat_house_interior_pack_table_roundsmall",
+      "category": "external-glb",
+      "format": "glb",
+      "path": "assets/cc0_cache/quat_house_interior_pack_table_roundsmall/quat_house_interior_pack_table_roundsmall.glb",
+      "version": "1.0.0",
+      "license": "CC0 / MIT",
+      "tags": [
+        "quaternius",
+        "glb"
+      ],
+      "description": "CC0 / MIT GLB from quaternius (public/glb/house_interior_pack/Table_RoundSmall.glb)",
+      "revisions": []
     }
   ],
   "external_sources": {
