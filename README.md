@@ -1,6 +1,6 @@
 # KURA — Zero-Bloat 3D Asset Vault & MCP Server
 
-![KURA Showcase](https://raw.githubusercontent.com/triwahyu45/ARSENAL/main/assets/showcase/showcase_kura.jpg)
+![KURA preview](social-preview.jpg)
 
 AI Agent Skill & local MCP server (`kura`) for **Antigravity**, **Claude Code**, and **OpenAI Codex**. Stores **pure-text Three.js ESM procedural builders** (~1–3 KB each) and connects on demand to **8 verified free/open-license 3D asset repositories** (~148,500+ models, HDRIs, and PBR materials) without bloating the repository.
 
