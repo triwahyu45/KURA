@@ -48,3 +48,7 @@ git clone https://github.com/triwahyu45/KURA.git ~/.claude/skills/KURA
 - `registry/sources.json` — Registry of 8 external 3D repos/APIs (`polyhaven`, `ambientcg`, `icosa`, `quaternius`, `toxsam`, `nasa`, `khronos`, `kenney`)
 - `assets/procedural/` — 8 built-in MIT pure-text Three.js ESM 3D builders (~15 KB total)
 - `tests/test_kura_mcp.py` — End-to-end MCP tool, security allowlist, Zip-Slip, & catalog test suite
+
+## Optional support
+
+ARSENAL skills are free and open source under the MIT License. If you'd like to support maintenance, use [Trakteer](https://trakteer.id/triwahyu45) or [Saweria](https://saweria.co/triwahyu45).

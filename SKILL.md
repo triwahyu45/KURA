@@ -58,6 +58,8 @@ Your central 3D asset library and versioned MCP server (`kura`). Keeps the repos
 1. Run `vault_stats()` (or `python -B tests/test_kura_mcp.py`) to confirm every registered path exists and `healthy == True`.
 2. Visually inspect a rendered frame of any newly created or revised 3D asset via `STUDIO` or `ATELIER` before marking it ready.
 
+Optional support: [Trakteer](https://trakteer.id/triwahyu45) or [Saweria](https://saweria.co/triwahyu45).
+
 ## Updates & Feedback (Optional)
 
 - **Weekly update check (read-only):** At most every 7 days, if `~/.config/arsenal/check_updates.py` exists, run `python -B ~/.config/arsenal/check_updates.py --quiet` (zero telemetry, never auto-overwrites; disable with `--disable`).
