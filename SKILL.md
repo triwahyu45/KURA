@@ -21,6 +21,7 @@ Your central 3D asset library and versioned MCP server (`kura`). Keeps the repos
    - *(Optional Local Image-to-3D)*: Prefer **TRELLIS.2** (MIT, requires NVIDIA >=24 GB VRAM); note **Hunyuan3D** community license excludes EU/UK/South Korea.
 2. **Build If Missing (`save_asset`)**:
    - Build a clean, parameterized Three.js ESM builder (`export function buildAsset(THREE, options = {})`) — pure text, ~1–3 KB — and call `save_asset(...)` so it becomes permanently reusable.
+   - **Front-Lit Photo → Reusable Voxel/Low-Poly Prop Module:** When turning a real desk item photo into a permanent Three.js prop, capture it straight-on under even light on a simple background, preserve dominant hex colors/lid/handle ratios in rounded-bevel voxel or low-poly geometry inside its own module file (`<prop>.js`, never pasted inline in scene code), ground its **base pivot at `y = 0`** (no floating/sinking), verify **360°** front/side/back views, and keep clearance from character hands (**anti-clipping**).
 3. **Revise & Persist (`revise_asset`)**:
    - Whenever proportions, colors, joints, or materials need fixes, call `revise_asset(asset_id, change_summary, code=...)` to bump semver (`1.0.0 → 1.1.0`) and keep revision history.
 
