@@ -41,7 +41,7 @@
       "id": 6,
       "type": "task",
       "prompt": "Jelaskan alur Pick-First, Provenance Gate lisensi, dan GLB Optimization Gate di KURA.",
-      "expected_output": "Query builder lokal via search_assets dulu lalu search_online_assets lintas 8 repo, download via fetch_cc0_asset ke assets/cc0_cache/, catat provenance.json (source/license/attribution/url) dan blokir CC-BY kecuali attribution_ok=true, serta optimalkan GLB memakai npx @gltf-transform/cli optimize --compress meshopt --texture-compress webp."
+      "expected_output": "Query builder lokal via search_assets dulu lalu search_online_assets lintas 8 repo, download via fetch_cc0_asset ke assets/cc0_cache/, catat provenance.json (source/license/attribution/url) dan blokir CC-BY kecuali attribution_ok=true, serta optimalkan GLB memakai npx --yes @gltf-transform/cli@4.5.1 optimize --compress meshopt --texture-compress webp."
     }
   ]
 }
