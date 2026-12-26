@@ -1,6 +1,6 @@
 ---
 name: kura
-description: "Zero-bloat 3D Props & Environment Asset Vault MCP server: procedural Three.js ESM builders (~1-3 KB), 8 external CC0/CC-BY 3D repos with provenance tracking, Sand3D Python, and gltf-transform GLB optimization. NOT for CAD (forge), Blender PBR (atelier), or VRoid/VRM characters (kagami)."
+description: "Zero-bloat 3D Props & Environment Asset Vault MCP server: procedural Three.js ESM builders (~1-3 KB), 8 external CC0/CC-BY 3D repos with provenance tracking, Sand3D Python, and gltf-transform GLB optimization. Use when searching, building, or validating reusable 3D props/environments. NOT for CAD (forge), Blender PBR (atelier), or VRoid/VRM characters (kagami)."
 license: MIT
 compatibility: Python 3.10+, Node.js (optional gltf-transform), MCP server
 ---
@@ -8,6 +8,7 @@ compatibility: Python 3.10+, Node.js (optional gltf-transform), MCP server
 # Kura — Zero-Bloat 3D Asset Vault & MCP Server
 
 Your central 3D asset library and versioned MCP server (`kura`). Keeps the repository ultra-light (~50 KB) by storing **pure-text Three.js ESM procedural builders** locally and querying **8 free/open-license external 3D repositories** on demand into gitignored `assets/cc0_cache/`.
+- **Golden Starter**: [`templates/prop_vault_scene.html`](templates/prop_vault_scene.html) (minimal Three.js prop preview scene) · Validator: [`scripts/check_manifest.py`](scripts/check_manifest.py) (`python -B scripts/check_manifest.py --self-test`).
 
 ---
 
@@ -53,6 +54,25 @@ Your central 3D asset library and versioned MCP server (`kura`). Keeps the repos
 - For web/showroom use, check file size, triangle count, texture resolution, material setup, and GLB/glTF import before adding the model. Prefer a smaller texture variant when it meets the visual need.
 
 ---
+
+## Quick Workflow
+
+1. Query local builders first (`search_assets`), then external CC0/CC-BY catalogs (`search_online_assets`).
+2. Validate every prop manifest with `python -B scripts/check_manifest.py manifest.json --json` before bundling.
+3. Fetch approved assets into gitignored `assets/cc0_cache/`, record `provenance.json`, and optimize GLBs with `gltf-transform`.
+4. Preview the prop in [`templates/prop_vault_scene.html`](templates/prop_vault_scene.html) (pivot `y = 0`, 360° clearance check) and save/revise via MCP.
+
+## Top Pitfalls
+
+- Committing heavy fetched `.glb`/HDRI files into Git instead of keeping them inside gitignored `assets/cc0_cache/`.
+- Assuming "Downloadable" on Sketchfab means CC0—always verify exact license and `attribution_ok` for `CC-BY`.
+- Leaving a prop's pivot floating/sunk instead of grounded at `y = 0`, breaking placement across scenes.
+- Skipping GLB meshopt/WebP optimization before loading assets into mobile web showrooms.
+
+## Example Prompt → Output
+
+- **Prompt:** "Validate my street-lamp prop manifest and confirm KURA's manifest checker works."
+- **Output:** `python -B scripts/check_manifest.py --self-test` → `SELF-TEST PASS`, then `check_manifest.py street_lamp.json --json` → `{"valid": true, "errors": []}`.
 
 ## Mandatory Self-Audit Gate
 
