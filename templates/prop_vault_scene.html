@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><title>KURA Prop Vault Starter</title>
+<style>html,body{margin:0;height:100%;background:#0b1117;overflow:hidden}</style>
+<script type="importmap">
+{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.170.0/examples/jsm/"}}
+</script>
+</head>
+<body>
+<script type="module">
+import * as THREE from "three";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x0b1117);
+const camera = new THREE.PerspectiveCamera(42, innerWidth / innerHeight, 0.1, 100);
+camera.position.set(2.8, 2.0, 3.2);
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setSize(innerWidth, innerHeight);
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+document.body.append(renderer.domElement);
+
+scene.add(new THREE.HemisphereLight(0xdbeafe, 0x1e293b, 0.9));
+const key = new THREE.DirectionalLight(0xfff1d6, 2.2);
+key.position.set(4, 6, 4);
+scene.add(key);
+
+// Swap with any KURA procedural prop or GLB loader
+const prop = new THREE.Mesh(
+  new THREE.TorusKnotGeometry(0.65, 0.22, 128, 24),
+  new THREE.MeshStandardMaterial({ color: 0x38bdf8, metalness: 0.45, roughness: 0.32 })
+);
+prop.position.y = 0.9;
+scene.add(prop);
+scene.add(new THREE.GridHelper(6, 12, 0x334155, 0x1e293b));
+
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true;
+addEventListener("resize", () => {
+  camera.aspect = innerWidth / innerHeight;
+  camera.updateProjectionMatrix();
+  renderer.setSize(innerWidth, innerHeight);
+});
+renderer.setAnimationLoop(() => { prop.rotation.y += 0.005; controls.update(); renderer.render(scene, camera); });
+</script>
+</body>
+</html>
