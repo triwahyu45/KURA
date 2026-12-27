@@ -25,6 +25,9 @@ Each entry ships with its compact `sand3d` Python program, OpenUSD (`.usda`) ass
 
 ---
 
+### External robot assets
+- [Sloyd robot models](https://www.sloyd.ai/free-3d-models/tag/robot) are visual meshes for previews and web use. Check the individual asset and [export terms](https://www.sloyd.ai/terms-of-use), record license and attribution, and author separate colliders, joints, mass and inertia before physics use. For assets with profile and validation evidence, search [NVIDIA SimReady Central](https://huggingface.co/blog/nvidia/simready-central-assets-robotics-ai-factories).
+
 ## 3. When to Pick `sand3d` vs `KURA` Three.js ESM vs `FORGE` (`build123d`)
 - **Three.js Web / `STUDIO` / `PRISM` lightweight props (`~1–3 KB`)**: Keep using native `KURA` Three.js ESM builders (`save_asset`).
 - **Articulated 3D Assets, Blender (`ATELIER`), USD, or URDF/SimReady Exports**: Use **`sand3d`** (`Sandflow-ai/sand3d`, `sand3d.sandflow.ai`) for 2–6× lower token cost than raw `bpy`, then inspect rendered stills before delivery (never trust one-shot output without visual QA).
