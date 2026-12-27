@@ -8,7 +8,7 @@ compatibility: Python 3.10+, Node.js (optional gltf-transform), MCP server
 # Kura — Zero-Bloat 3D Asset Vault & MCP Server
 
 Your central 3D asset library and versioned MCP server (`kura`). Keeps the repository ultra-light (~50 KB) by storing **pure-text Three.js ESM procedural builders** locally and querying **8 free/open-license external 3D repositories** on demand into gitignored `assets/cc0_cache/`.
-- **Golden Starter**: [`templates/prop_vault_scene.html`](templates/prop_vault_scene.html) (minimal Three.js prop preview scene) · Validator: [`scripts/check_manifest.py`](scripts/check_manifest.py) (`python -B scripts/check_manifest.py --self-test`).
+- **Golden Starter**: [`templates/prop_vault_scene.html`](templates/prop_vault_scene.html) (minimal Three.js prop preview scene) · Validator: [`scripts/check_manifest.py`](scripts/check_manifest.py) (`python -B scripts/check_manifest.py --self-test`) · Nature builders: [`references/procedural-nature-and-foliage-cards.md`](references/procedural-nature-and-foliage-cards.md).
 
 ---
 
