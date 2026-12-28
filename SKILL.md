@@ -52,6 +52,7 @@ Your central 3D asset library and versioned MCP server (`kura`). Keeps the repos
 - Before using a model, verify that downloads are enabled and inspect that model's exact license. Sketchfab downloadable models use Creative Commons licenses, but terms vary: CC0 needs no attribution; CC BY requires attribution; NC disallows commercial use; ND restricts derivatives; SA requires compatible share-alike terms. Paid store assets and editorial licenses have separate restrictions. A “Download 3D model” result label does not by itself mean CC0 or commercially reusable.
 - Treat “free to download” as distinct from “free for this project.” Keep the model URL, creator, license name/version, required attribution, and access date in `provenance.json`. Do not cache or redistribute an asset until its license permits the intended use and delivery method.
 - For web/showroom use, check file size, triangle count, texture resolution, material setup, and GLB/glTF import before adding the model. Prefer a smaller texture variant when it meets the visual need.
+- For reusable multi-episode **World Libraries**, style-matched skies/materials, and ready-to-paste `CC BY 4.0` / OSM `ODbL 1.0` credits, load [`references/world-library-and-cc-credits.md`](references/world-library-and-cc-credits.md).
 
 ---
 
