@@ -53,6 +53,7 @@ Your central 3D asset library and versioned MCP server (`kura`). Keeps the repos
 - Treat “free to download” as distinct from “free for this project.” Keep the model URL, creator, license name/version, required attribution, and access date in `provenance.json`. Do not cache or redistribute an asset until its license permits the intended use and delivery method.
 - For web/showroom use, check file size, triangle count, texture resolution, material setup, and GLB/glTF import before adding the model. Prefer a smaller texture variant when it meets the visual need.
 - For reusable multi-episode **World Libraries**, style-matched skies/materials, and ready-to-paste `CC BY 4.0` / OSM `ODbL 1.0` credits, load [`references/world-library-and-cc-credits.md`](references/world-library-and-cc-credits.md).
+- **Indonesian-Themed GLB Library (Manual / CLI Only — Attribution + No-Resale):** [`references/indonesian-glb-assets-chalidade.md`](references/indonesian-glb-assets-chalidade.md) *(511+ rigged Indonesian characters, warung/ruko, vehicles, ghosts, animals, & props from `chalidade/character-3d` / `3d.covatom.com`; selective `ambil.mjs` fetch — do **not** clone 2.4 GB; commercial finished works OK with credit, no asset resale).*
 
 ---
 
