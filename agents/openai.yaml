@@ -1,0 +1,4 @@
+interface:
+  display_name: "KURA"
+  short_description: "Source, prepare, and organize production-ready 3D assets."
+  brand_color: "#8B5CF6"
