@@ -1,6 +1,6 @@
 ---
 name: kura
-description: "Zero-bloat 3D Props & Environment Asset Vault MCP server: procedural Three.js ESM builders (~1-3 KB), 8 external CC0/CC-BY 3D repos with provenance tracking, Sand3D Python, and gltf-transform GLB optimization. Use when searching, building, or validating reusable 3D props/environments. NOT for CAD (forge), Blender PBR (atelier), or VRoid/VRM characters (kagami)."
+description: "Zero-bloat 3D Props & Environment Vault MCP: procedural Three.js ESM builders (~1-3 KB), 8 CC0/CC-BY 3D repos with provenance, Sand3D Python, and gltf-transform GLB optimization. Use when searching, building, or validating reusable 3D props. NOT for CAD (forge), Blender PBR (atelier), or VRM characters (kagami)."
 license: MIT
 compatibility: Python 3.10+, Node.js (optional gltf-transform), MCP server
 ---
